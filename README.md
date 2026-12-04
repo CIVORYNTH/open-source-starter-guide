@@ -1,53 +1,74 @@
 # Open Source Starter Guide
 
-A beginner-friendly guide to learning open source, using GitHub, and contributing through coding, writing, translation, and accessibility.
+> **Learn openly. Contribute meaningfully. Help make useful knowledge accessible to everyone.**
 
-You do not need to be an experienced programmer to contribute to open source. Clear explanations, careful proofreading, useful examples, translation, and accessibility feedback can all make a project better.
+A beginner-friendly guide to learning open source, using GitHub, and contributing through **coding, writing, translation, research, testing, and accessibility**.
+
+**You do not need to be an experienced programmer to contribute.** Clear explanations, careful proofreading, useful examples, translation, and accessibility feedback can all make a project better.
+
+> [!TIP]
+> **New to open source?** Start with the sections *Who is this guide for?*, *Ways to contribute*, and *Your first contribution*. You can begin with a small documentation correction. No programming experience is required.
 
 ## What is open source?
 
-Open-source projects make their source materials available under a licence that explains how people may use, study, modify, and share them.
+Open-source projects make their source materials available under a **licence** that explains how people may use, study, modify, and share them.
 
 People contribute by improving a project together. Contributions are reviewed so that changes can be checked before they become part of the project.
 
-**Important:** Publicly visible code or documents are not automatically free to reuse. Always check the project's licence and contribution instructions.
+> [!IMPORTANT]
+> **Publicly visible does not automatically mean free to reuse.** Always check a project's licence and contribution instructions before copying, changing, or sharing its material.
 
 ## Who is this guide for?
 
 This guide is for people who are:
-- completely new to GitHub;
-- curious about how open-source communities work;
-- interested in contributing without writing code;
-- learning to collaborate through issues and pull requests; or
-- looking for ways to make projects clearer and more accessible.
+
+- **Completely new to GitHub** and unsure where to begin.
+- Curious about how open-source communities work.
+- Interested in contributing **without writing code**.
+- Learning to collaborate through issues and pull requests.
+- Looking for ways to make projects clearer and more accessible.
 
 ## Ways to contribute
 
-You can make a useful contribution in many ways:
+**There are many useful ways to help.** Choose an activity that matches your current skills and interests.
 
 | Contribution | What you can do |
 | --- | --- |
-| Documentation | Fix unclear instructions or explain a topic in simpler language. |
-| Proofreading | Report spelling, grammar, or formatting problems. |
-| Translation | Help translate material while preserving its meaning. |
-| Accessibility | Identify confusing navigation, missing descriptions, or readability problems. |
-| Testing | Follow documented steps and report what works or does not work. |
-| Research | Check facts and links, then provide reliable sources. |
-| Code | Fix a bug or add a small improvement when you are ready. |
+| **Documentation** | Fix unclear instructions or explain a topic in simpler language. |
+| **Proofreading** | Report spelling, grammar, or formatting problems. |
+| **Translation** | Help translate material while preserving its meaning. |
+| **Accessibility** | Identify confusing navigation, missing descriptions, or readability problems. |
+| **Testing** | Follow documented steps and report what works or does not work. |
+| **Research** | Check facts and links, then provide reliable sources. |
+| **Code** | Fix a bug or add a small improvement when you are ready. |
 
-Start with a small change. A useful, carefully checked correction is better than a large change you do not understand.
+> [!NOTE]
+> **Start small.** A useful, carefully checked correction is better than a large change you do not understand.
 
 ## Your first contribution: the basic workflow
 
-1. **Choose a project.** Read its README and contribution instructions.
-2. **Check the licence.** Make sure the project explains how its work may be reused and contributed to.
-3. **Look for an existing issue.** Search before opening a new one so that the same problem is not reported twice.
-4. **Ask or clarify when needed.** Explain what you plan to work on, especially if the change is substantial.
-5. **Make a focused change.** Keep it small and related to the issue.
-6. **Check your work.** Read the result, test the instructions, and verify links or sources.
-7. **Submit a pull request.** Describe what changed and why. Be open to review and suggestions.
+Follow these steps when you want to contribute to an open-source project.
 
-A pull request is a proposal to add changes to a project. It is reviewed before being merged.
+1. **Choose a project.** Open its GitHub page and read its README and contribution instructions.
+2. **Check the licence.** Confirm that the project explains how its work may be reused and contributed to.
+3. **Find something to improve.** Look through the project's Issues page for an existing problem or suggestion.
+4. **Check before starting.** Read the discussion and ask for clarification if the task is unclear or substantial.
+5. **Make a focused change.** Keep your contribution small and related to the issue.
+6. **Review your work.** Check spelling, links, formatting, sources, and any relevant tests.
+7. **Submit a pull request.** Explain what you changed, why you changed it, and what you checked.
+
+**What is a pull request?** It is a proposal asking a project maintainer to review and possibly add your changes to the project.
+
+### How to find an issue on GitHub
+
+1. Open the repository's GitHub page.
+2. Select the **Issues** tab.
+3. Read the issue title and description.
+4. Check the comments to see whether someone is already working on it.
+5. Read any contribution guidance before beginning.
+6. If the project welcomes volunteers, leave a short, respectful comment explaining what you would like to help with.
+
+**Do not assume an issue is available just because it is open.** Check with the maintainers when the project's instructions ask you to do so.
 
 ## A few GitHub terms
 
@@ -61,42 +82,48 @@ A pull request is a proposal to add changes to a project. It is reviewed before 
 
 ## Good contribution habits
 
-- Be respectful and assume good intentions.
-- Read the project's instructions before making changes.
-- Do not copy material unless its licence permits it.
-- Do not publish passwords, private keys, personal information, or confidential material.
-- Be honest about what you tested and what you did not test.
-- Keep discussions focused on the work, not on attacking people.
-- Accept that maintainers may ask for changes or decide not to accept a contribution.
+- **Be respectful.** Assume good intentions and discuss the work constructively.
+- **Read the instructions.** Each project may have different contribution rules.
+- **Respect licences.** Do not copy material unless its licence permits it.
+- **Protect privacy.** Never publish passwords, private keys, personal information, or confidential material.
+- **Be accurate.** Be honest about what you tested and what you did not test.
+- **Stay focused.** Keep discussions about the work, not personal attacks.
+- **Accept review.** Maintainers may request changes or decide not to accept a contribution.
+
+> [!WARNING]
+> **Never put passwords, access tokens, private keys, or other secrets in a public repository.** If you accidentally publish a secret, treat it as exposed and replace or revoke it immediately.
 
 ## How this guide will grow
 
-This repository will develop into a practical learning resource with:
-- step-by-step GitHub tutorials;
-- beginner exercises and examples;
-- guidance for non-code contributions;
-- translation and accessibility guidance; and
-- checklists for reviewing contributions.
+This repository aims to become a practical learning resource containing:
 
-New material should be accurate, beginner-friendly, and useful to people with different levels of experience.
+- Step-by-step GitHub tutorials.
+- Beginner exercises and examples.
+- Guidance for non-code contributions.
+- Translation and accessibility guidance.
+- Checklists for reviewing contributions.
+
+**Our standard:** New material should be accurate, beginner-friendly, clearly explained, and useful to people with different levels of experience.
 
 ## Contributing to this guide
 
-Suggestions and improvements are welcome. Before opening an issue or pull request:
+Suggestions and improvements are welcome.
 
-1. Check whether the topic is already covered.
-2. Explain the problem or proposed improvement clearly.
-3. Include sources for factual claims where appropriate.
-4. Keep changes focused and easy to review.
+Before opening an issue or pull request:
 
-For now, please use GitHub Issues to suggest topics or report problems. Contribution guidelines will be added as this repository develops.
+1. **Check what already exists** so that the same suggestion is not repeated.
+2. **Explain the problem clearly** and describe the improvement you propose.
+3. **Include reliable sources** for factual claims where appropriate.
+4. **Keep changes focused** so that they are easy to review.
+
+For now, please use the repository's **Issues** tab to suggest topics or report problems. More detailed contribution guidelines will be added as the repository develops.
 
 ## About EduForgeLabs
 
-EduForgeLabs is building a community around practical learning, open knowledge, accessibility, and responsible collaboration.
+EduForgeLabs is building a community around **practical learning, open knowledge, accessibility, and responsible collaboration**.
 
-The aim is simple: make useful knowledge easier to learn, improve, and share. Participation should be respectful and welcoming to people regardless of background, location, or experience.
+The aim is simple: **make useful knowledge easier to learn, improve, and share.** Participation should be respectful and welcoming to people regardless of background, location, or experience.
 
 ---
 
-**Start small. Learn openly. Help make knowledge more useful.**
+> **Start small. Learn openly. Help make knowledge more useful.**
