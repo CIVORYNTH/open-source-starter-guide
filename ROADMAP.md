@@ -68,7 +68,7 @@ Work should be prioritized using these questions:
 
 ## How to suggest a roadmap change
 
-Open a [new issue](https://github.com/EduForgeLabs/open-source-starter-guide/issues/new/choose) and choose **Suggest an improvement**. Explain the need, who it would help, and any useful examples or sources.
+Open a [new issue](https://github.com/CIVORYNTH/open-source-starter-guide/issues/new/choose) and choose **Suggest an improvement**. Explain the need, who it would help, and any useful examples or sources.
 
 Roadmap items may change as the project learns from contributors. **A planned item is not a delivery date or a guarantee.**
 
