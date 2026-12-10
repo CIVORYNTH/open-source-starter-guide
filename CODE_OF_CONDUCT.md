@@ -2,7 +2,7 @@
 
 ## Our commitment
 
-EduForgeLabs aims to build a welcoming community for people who want to learn, share knowledge, improve accessibility, and contribute to open-source projects.
+CIVORYNTH aims to build a welcoming community for people who want to learn, share knowledge, improve accessibility, and contribute to open-source projects.
 
 We want participation to be respectful and constructive, regardless of a person's age, disability, appearance, background, nationality, language, experience, education, identity, or beliefs.
 
@@ -39,7 +39,7 @@ Disagreement, respectful criticism, and good-faith questions are welcome. Abuse 
 
 ## Where this applies
 
-This Code of Conduct applies in EduForgeLabs project spaces, including repository issues, pull requests, discussions, review comments, and other community spaces when someone is representing or participating in the project.
+This Code of Conduct applies in CIVORYNTH project spaces, including repository issues, pull requests, discussions, review comments, and other community spaces when someone is representing or participating in the project.
 
 It also applies when community behaviour outside project spaces has a direct and serious effect on the safety or participation of members in the project.
 
@@ -49,7 +49,7 @@ If you experience or witness behaviour that violates this Code:
 
 1. **Do not start a public argument.** Avoid escalating the situation.
 2. **Keep relevant information.** If it is safe to do so, note the relevant links, dates, and context.
-3. **Contact the repository maintainers privately.** Use a private contact method listed on the EduForgeLabs GitHub profile, if available. Do not post sensitive personal information in a public issue.
+3. **Contact the repository maintainers privately.** Use a private contact method listed on the CIVORYNTH GitHub profile, if available. Do not post sensitive personal information in a public issue.
 4. **Describe what happened.** Include links or context that will help the maintainers understand the concern. Share only information necessary to explain it.
 
 Please do not use public project issues to report private or sensitive incidents.
@@ -84,4 +84,4 @@ Maintainers are responsible for explaining and applying these expectations consi
 
 A healthy open-source community is built through everyday actions. Welcome newcomers, explain things clearly, respect boundaries, and help keep discussions focused on useful work.
 
-Thank you for helping make EduForgeLabs a respectful place to learn and contribute.
+Thank you for helping make CIVORYNTH a respectful place to learn and contribute.
