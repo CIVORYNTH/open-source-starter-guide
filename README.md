@@ -116,14 +116,10 @@ Before opening an issue or pull request:
 3. **Include reliable sources** for factual claims where appropriate.
 4. **Keep changes focused** so that they are easy to review.
 
-For now, please use the repository's **Issues** tab to suggest topics or report problems. More detailed contribution guidelines will be added as the repository develops.
+For contribution instructions, see [CONTRIBUTING.md](CONTRIBUTING.md). Use the repository's **Issues** tab to suggest topics, report problems, or propose improvements.
 
-## About EduForgeLabs
+## About CIVORYNTH
 
-EduForgeLabs is building a community around **practical learning, open knowledge, accessibility, and responsible collaboration**.
+This guide is part of CIVORYNTH's commitment to practical learning, open knowledge, accessibility, and responsible collaboration.
 
-The aim is simple: **make useful knowledge easier to learn, improve, and share.** Participation should be respectful and welcoming to people regardless of background, location, or experience.
-
----
-
-> **Start small. Learn openly. Help make knowledge more useful.**
+Our aim is to make useful knowledge easier to learn, improve, and share.
